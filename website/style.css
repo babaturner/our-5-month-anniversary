@@ -1,0 +1,539 @@
+@import url('https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap');
+
+*{
+margin:0;
+padding:0;
+box-sizing:border-box;
+font-family:'Poppins',sans-serif;
+}
+
+html{
+scroll-behavior:smooth;
+}
+
+body{
+overflow-x:hidden;
+overflow-y:auto;
+min-height:100vh;
+background:linear-gradient(
+-45deg,
+#120018,
+#2b0f54,
+#5b0e7d,
+#ff4d8d
+);
+background-size:400% 400%;
+animation:bgAnimation 15s ease infinite;
+color:white;
+}
+
+@keyframes bgAnimation{
+
+0%{
+background-position:0% 50%;
+}
+
+50%{
+background-position:100% 50%;
+}
+
+100%{
+background-position:0% 50%;
+}
+
+}
+
+
+/* STARS */
+
+#stars{
+
+position:fixed;
+
+top:0;
+left:0;
+
+height:100%;
+width:100%;
+
+background:
+
+radial-gradient(white 1px, transparent 1px);
+
+background-size:50px 50px;
+
+opacity:.35;
+
+z-index:-1;
+
+animation:starsMove 20s linear infinite;
+
+}
+
+@keyframes starsMove{
+
+0%{
+transform:translateY(0);
+}
+
+100%{
+transform:translateY(100px);
+}
+
+}
+
+
+/* LOGIN */
+
+#loginPage{
+
+height:100vh;
+
+display:flex;
+
+justify-content:center;
+
+align-items:center;
+
+}
+
+.glass-box{
+
+width:360px;
+
+padding:40px;
+
+text-align:center;
+
+background:rgba(255,255,255,.1);
+
+backdrop-filter:blur(20px);
+
+border-radius:30px;
+
+box-shadow:
+
+0 0 20px rgba(255,255,255,.2),
+
+0 0 40px rgba(255,105,180,.3);
+
+}
+
+.glass-box h1{
+
+animation:glow 2s infinite alternate;
+
+}
+
+@keyframes glow{
+
+from{
+
+text-shadow:0 0 10px white;
+
+}
+
+to{
+
+text-shadow:0 0 30px hotpink;
+
+}
+
+}
+
+.unlock-btn{
+
+border:none;
+
+padding:15px 30px;
+
+background:#ff4d8d;
+
+color:white;
+
+border-radius:50px;
+
+font-size:18px;
+
+transition:.5s;
+
+}
+
+.unlock-btn:hover{
+
+transform:scale(1.1);
+
+box-shadow:
+
+0 0 20px pink,
+
+0 0 40px hotpink;
+
+}
+
+
+/* MAIN WEBSITE */
+
+#mainWebsite{
+
+display:none;
+
+padding-top:80px;
+
+padding-bottom:100px;
+
+animation:fadeIn 2s;
+
+}
+
+@keyframes fadeIn{
+
+from{
+
+opacity:0;
+
+}
+
+to{
+
+opacity:1;
+
+}
+
+}
+
+.main-title{
+
+font-size:65px;
+
+text-align:center;
+
+animation:glow 2s infinite alternate;
+
+}
+
+.typing-text{
+
+margin-top:25px;
+
+text-align:center;
+
+color:#ffd6eb;
+
+font-size:24px;
+
+}
+
+.emoji-box{
+
+font-size:40px;
+
+text-align:center;
+
+margin-top:30px;
+
+animation:emojiMove 2s infinite;
+
+}
+
+@keyframes emojiMove{
+
+50%{
+
+transform:translateY(-10px);
+
+}
+
+}
+
+/* ROMANTIC CARDS */
+
+.romantic-card{
+
+max-width:850px;
+
+margin:auto;
+
+padding:35px;
+
+margin-top:40px;
+
+border-radius:30px;
+
+background:rgba(255,255,255,.1);
+
+backdrop-filter:blur(20px);
+
+box-shadow:
+
+0 0 20px rgba(255,255,255,.2);
+
+transition:.5s;
+
+}
+
+.romantic-card:hover{
+
+transform:translateY(-8px);
+
+box-shadow:
+
+0 0 30px pink,
+
+0 0 50px hotpink;
+
+}
+
+.romantic-card h2{
+
+color:#ffd3e8;
+
+margin-bottom:20px;
+
+}
+
+.romantic-card p{
+
+font-size:18px;
+
+line-height:35px;
+
+}
+
+
+/* LOVE BUTTON */
+
+.love-btn{
+
+padding:15px 35px;
+
+font-size:20px;
+
+border:none;
+
+border-radius:50px;
+
+background:#ff4d8d;
+
+color:white;
+
+transition:.5s;
+
+animation:pulseLove 1.5s infinite;
+
+}
+
+.love-btn:hover{
+
+transform:scale(1.1);
+
+}
+
+@keyframes pulseLove{
+
+50%{
+
+box-shadow:
+
+0 0 20px pink,
+
+0 0 40px hotpink;
+
+}
+
+}
+
+
+/* HEART RAIN */
+
+.heart{
+
+position:fixed;
+
+top:-50px;
+
+font-size:30px;
+
+pointer-events:none;
+
+animation:heartFall linear infinite;
+
+}
+
+@keyframes heartFall{
+
+0%{
+
+transform:translateY(-50px) rotate(0deg);
+
+opacity:1;
+
+}
+
+100%{
+
+transform:translateY(120vh) rotate(360deg);
+
+opacity:0;
+
+}
+
+}
+
+
+/* ROSE */
+
+.rose{
+
+position:fixed;
+
+top:-50px;
+
+font-size:28px;
+
+pointer-events:none;
+
+animation:roseFall linear infinite;
+
+}
+
+@keyframes roseFall{
+
+0%{
+
+transform:translateY(-50px) rotate(0deg);
+
+}
+
+100%{
+
+transform:translateY(120vh) rotate(720deg);
+
+}
+
+}
+
+
+/* POPUP */
+
+#popup{
+
+display:none;
+
+position:fixed;
+
+top:0;
+
+left:0;
+
+height:100%;
+
+width:100%;
+
+background:rgba(0,0,0,.8);
+
+justify-content:center;
+
+align-items:center;
+
+z-index:999;
+
+}
+
+.popup-box{
+
+background:white;
+
+color:black;
+
+padding:40px;
+
+border-radius:25px;
+
+width:350px;
+
+text-align:center;
+
+animation:popupAnim .7s;
+
+}
+
+@keyframes popupAnim{
+
+from{
+
+transform:scale(.5);
+
+opacity:0;
+
+}
+
+to{
+
+transform:scale(1);
+
+opacity:1;
+
+}
+
+}
+
+
+/* SCROLLBAR */
+
+::-webkit-scrollbar{
+
+width:10px;
+
+}
+
+::-webkit-scrollbar-track{
+
+background:#160023;
+
+}
+
+::-webkit-scrollbar-thumb{
+
+background:#ff4d8d;
+
+border-radius:20px;
+
+}
+
+
+/* MOBILE */
+
+@media(max-width:768px){
+
+.main-title{
+
+font-size:38px;
+
+}
+
+.typing-text{
+
+font-size:18px;
+
+}
+
+.emoji-box{
+
+font-size:28px;
+
+}
+
+.romantic-card{
+
+width:95%;
+
+}
+
+.glass-box{
+
+width:90%;
+
+}
+
+}
